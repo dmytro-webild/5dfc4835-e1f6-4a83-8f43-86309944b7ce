@@ -58,7 +58,7 @@ export default function LandingPage() {
       <MetricCardTen
       animationType="slide-up"
       useInvertedBackground={false}
-      textboxLayout="left"
+      textboxLayout="centered"
       metrics={[
         { id: "m1", title: "Satellite Link", subtitle: "Status: Stable", category: "Network", value: "LINKED" },
         { id: "m2", title: "Drone Fleet", subtitle: "Status: Active", category: "Assets", value: "84/84" },
