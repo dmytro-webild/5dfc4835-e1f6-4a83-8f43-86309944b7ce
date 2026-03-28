@@ -72,7 +72,7 @@ export default function LandingPage() {
         },
       ]}
       enableKpiAnimation={true}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/a-high-tech-dark-mode-command-center-int-1774739866364-ce1c4e2e.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/a-high-tech-dark-mode-command-center-int-1774739866364-ce1c4e2e.png?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -133,12 +133,12 @@ export default function LandingPage() {
           title: "Real-time Geofencing",
           description: "Instant notification of perimeter breaches.",
           phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png?_wi=1",
           },
           phoneTwo: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png?_wi=1",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/a-high-tech-dark-mode-command-center-int-1774739866364-ce1c4e2e.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/a-high-tech-dark-mode-command-center-int-1774739866364-ce1c4e2e.png?_wi=2",
           imageAlt: "A high-tech, dark mode command center interface for a government intelligence agency. Glowing red da",
         },
         {
@@ -146,12 +146,12 @@ export default function LandingPage() {
           title: "Thermal Signature Detection",
           description: "Identify heat signatures across terrain.",
           phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/secure-encrypted-digital-terminal-screen-1774739866056-d208d90d.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/secure-encrypted-digital-terminal-screen-1774739866056-d208d90d.png?_wi=1",
           },
           phoneTwo: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png?_wi=2",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png?_wi=3",
           imageAlt: "Aerial view of a covert surveillance drone tracking vehicle movement on a city map. High precision, ",
         },
         {
@@ -159,12 +159,12 @@ export default function LandingPage() {
           title: "Encrypted Satellite Comms",
           description: "Secure line of communication worldwide.",
           phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png?_wi=2",
           },
           phoneTwo: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/secure-encrypted-digital-terminal-screen-1774739866056-d208d90d.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/secure-encrypted-digital-terminal-screen-1774739866056-d208d90d.png?_wi=2",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png?_wi=3",
           imageAlt: "Advanced cryptographic satellite communication array station.",
         },
       ]}
@@ -185,31 +185,31 @@ export default function LandingPage() {
           id: "p1",
           name: "Standard Comms Unit",
           price: "Level 1",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png?_wi=4",
         },
         {
           id: "p2",
           name: "Enhanced Tactical Drone",
           price: "Level 3",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png?_wi=4",
         },
         {
           id: "p3",
           name: "Encrypted Storage Drive",
           price: "Level 2",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/secure-encrypted-digital-terminal-screen-1774739866056-d208d90d.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/secure-encrypted-digital-terminal-screen-1774739866056-d208d90d.png?_wi=3",
         },
         {
           id: "p4",
           name: "Thermal Optic Array",
           price: "Level 3",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png?_wi=5",
         },
         {
           id: "p5",
           name: "Mobile Signal Jammer",
           price: "Level 2",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png?_wi=5",
         },
       ]}
       title="FIELD ASSETS INVENTORY"
