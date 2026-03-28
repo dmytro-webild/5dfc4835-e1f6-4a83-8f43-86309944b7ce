@@ -79,18 +79,18 @@ export default function LandingPage() {
             features={[
                 {
                 id: 1,
-                title: "Real-time Geofencing",                description: "Instant notification of perimeter breaches.",                phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png" },
-                phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png" }
+                title: "Real-time Geofencing",                description: "Instant notification of perimeter breaches.",                phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png?_wi=1" },
+                phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png?_wi=1" }
                 },
                 {
                 id: 2,
-                title: "Thermal Signature Detection",                description: "Identify heat signatures across terrain.",                phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/secure-encrypted-digital-terminal-screen-1774739866056-d208d90d.png" },
-                phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png" }
+                title: "Thermal Signature Detection",                description: "Identify heat signatures across terrain.",                phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/secure-encrypted-digital-terminal-screen-1774739866056-d208d90d.png?_wi=1" },
+                phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png?_wi=2" }
                 },
                 {
                 id: 3,
-                title: "Encrypted Satellite Comms",                description: "Secure line of communication worldwide.",                phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png" },
-                phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/secure-encrypted-digital-terminal-screen-1774739866056-d208d90d.png" }
+                title: "Encrypted Satellite Comms",                description: "Secure line of communication worldwide.",                phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png?_wi=2" },
+                phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/secure-encrypted-digital-terminal-screen-1774739866056-d208d90d.png?_wi=2" }
                 },
             ]}
             showStepNumbers={true}
@@ -106,11 +106,11 @@ export default function LandingPage() {
             gridVariant="bento-grid"
             useInvertedBackground={false}
             products={[
-                { id: "p1", name: "Standard Comms Unit", price: "Level 1", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png" },
-                { id: "p2", name: "Enhanced Tactical Drone", price: "Level 3", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png" },
-                { id: "p3", name: "Encrypted Storage Drive", price: "Level 2", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/secure-encrypted-digital-terminal-screen-1774739866056-d208d90d.png" },
-                { id: "p4", name: "Thermal Optic Array", price: "Level 3", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png" },
-                { id: "p5", name: "Mobile Signal Jammer", price: "Level 2", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png" },
+                { id: "p1", name: "Standard Comms Unit", price: "Level 1", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png?_wi=3" },
+                { id: "p2", name: "Enhanced Tactical Drone", price: "Level 3", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png?_wi=3" },
+                { id: "p3", name: "Encrypted Storage Drive", price: "Level 2", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/secure-encrypted-digital-terminal-screen-1774739866056-d208d90d.png?_wi=3" },
+                { id: "p4", name: "Thermal Optic Array", price: "Level 3", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/aerial-view-of-a-covert-surveillance-dro-1774739866874-f3727458.png?_wi=4" },
+                { id: "p5", name: "Mobile Signal Jammer", price: "Level 2", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Bav8MOYfPwwBIT2gNfAJCxngW3/advanced-cryptographic-satellite-communi-1774739865212-45cf9859.png?_wi=4" },
             ]}
             title="FIELD ASSETS INVENTORY"
             description="Monitor and request gear for next deployment."
